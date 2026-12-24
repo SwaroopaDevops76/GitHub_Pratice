@@ -1,2 +1,6 @@
 This file contains devops commands
+Commands are:
+git push
+git pull
+git merge
 Hi welcome to devops
